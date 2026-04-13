@@ -1,0 +1,63 @@
+<div class="container mt-4">
+  <div class="text-center mb-4">
+    <h1 class="task-heading">Posts Task</h1>
+    <p class="task-subheading">
+      POST TASK 
+    </p>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let post of postsArr">
+      <div class="card h-100">
+        <div class="card-header postCard">
+          <h2 class="mb-0" [title]="post.title" matTooltip="{{ post.title }}">
+            {{ post.title }}
+          </h2>
+        </div>
+
+        <div class="card-body">
+          <p class="mb-0">{{ post.body }}</p>
+        </div>
+
+        <div class="card-footer d-flex justify-content-between">
+          <button mat-raised-button color="primary">Edit</button>
+          <button mat-raised-button color="warn">Remove</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div class="container mt-4">
+  <div class="text-center mb-4">
+    <h1 class="task-heading">Skills Data</h1>
+    <p class="task-subheading">SKILLS POST</p>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let skill of skillsArr">
+      <div class="postCard card h-100">
+        <div class="card-header">
+          <h2 class="mb-0" [matTooltip]="skill.title">
+            {{ skill.title }}
+          </h2>
+        </div>
+
+        <div class="card-body">
+          <p>{{ skill.body }}</p>
+        </div>
+
+        <mat-card-actions class="d-flex justify-content-between">
+          <button mat-button color="warn">LIKE</button>
+          <button mat-button color="primary">SHARE</button>
+        </mat-card-actions>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+  
